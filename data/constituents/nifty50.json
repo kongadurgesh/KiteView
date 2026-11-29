@@ -3,7 +3,7 @@
   "label": "Nifty 50",
   "group": "indian",
   "source": "niftyindices",
-  "asOf": "2026-05-25",
+  "asOf": "2026-10-18",
   "isProxy": false,
   "stocks": [
     {
@@ -29,6 +29,11 @@
     {
       "symbol": "AXISBANK.NS",
       "shortName": "Axis Bank Ltd.",
+      "marketCap": 0
+    },
+    {
+      "symbol": "BSE.NS",
+      "shortName": "BSE Ltd.",
       "marketCap": 0
     },
     {
@@ -249,11 +254,6 @@
     {
       "symbol": "ULTRACEMCO.NS",
       "shortName": "UltraTech Cement Ltd.",
-      "marketCap": 0
-    },
-    {
-      "symbol": "WIPRO.NS",
-      "shortName": "Wipro Ltd.",
       "marketCap": 0
     }
   ]

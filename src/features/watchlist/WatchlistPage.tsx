@@ -15,6 +15,7 @@ import {
   TextField,
   Typography,
   useTheme,
+  TableSortLabel,
 } from "@mui/material";
 import ArrowBackRoundedIcon from "@mui/icons-material/ArrowBackRounded";
 import LockOutlinedIcon from "@mui/icons-material/LockOutlined";
@@ -58,6 +59,60 @@ function SignalBadge({ signal }: { signal: "BUY" | "WAIT" }) {
       }}
     />
   );
+}
+
+type WatchlistSortKey =
+  | "stock"
+  | "cmp"
+  | "signal"
+  | "buy"
+  | "distance"
+  | "pattern"
+  | "swot";
+
+type WatchlistSort = {
+  key: WatchlistSortKey;
+  direction: "asc" | "desc";
+};
+
+function getWatchlistSortValue(
+  key: WatchlistSortKey,
+  item: WatchlistItem,
+  snapshot: WatchlistSnapshot | undefined,
+): string | number | null {
+  switch (key) {
+    case "stock":
+      return (snapshot?.shortName ?? item.shortName).toLocaleLowerCase();
+    case "cmp":
+      return snapshot && Number.isFinite(snapshot.currentPrice)
+        ? snapshot.currentPrice
+        : null;
+    case "signal":
+      return snapshot?.signal ?? null;
+    case "buy":
+      return snapshot && Number.isFinite(snapshot.buyPrice)
+        ? snapshot.buyPrice
+        : null;
+    case "distance":
+      return snapshot?.buyPrice && snapshot.currentPrice
+        ? ((snapshot.currentPrice - snapshot.buyPrice) / snapshot.buyPrice) * 100
+        : null;
+    case "pattern":
+      return snapshot?.patternDate ?? null;
+    case "swot": {
+      const counts = [
+        snapshot?.swotStrengths,
+        snapshot?.swotWeaknesses,
+        snapshot?.swotOpportunities,
+        snapshot?.swotThreats,
+      ];
+      if (counts.every((count) => count == null)) return null;
+      return (snapshot?.swotStrengths ?? 0)
+        + (snapshot?.swotOpportunities ?? 0)
+        - (snapshot?.swotWeaknesses ?? 0)
+        - (snapshot?.swotThreats ?? 0);
+    }
+  }
 }
 
 function ThesisPanel({
@@ -241,6 +296,7 @@ export function WatchlistPage() {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [expanded, setExpanded] = useState<string | null>(null);
+  const [sort, setSort] = useState<WatchlistSort | null>(null);
   const [alertMessages, setAlertMessages] = useState<string[]>([]);
   const [lastRefresh, setLastRefresh] = useState<Date | null>(null);
   const [notifPerm, setNotifPerm] = useState<
@@ -257,6 +313,28 @@ export function WatchlistPage() {
   const theme = useTheme();
 
   const symbolsKey = active?.items.map((i) => i.symbol).join(",") ?? "";
+  const items = active?.items ?? [];
+  const sortedItems = sort
+    ? [...items].sort((left, right) => {
+        const leftValue = getWatchlistSortValue(
+          sort.key,
+          left,
+          snapshots[left.symbol],
+        );
+        const rightValue = getWatchlistSortValue(
+          sort.key,
+          right,
+          snapshots[right.symbol],
+        );
+        if (leftValue == null) return rightValue == null ? 0 : 1;
+        if (rightValue == null) return -1;
+        const comparison =
+          typeof leftValue === "number" && typeof rightValue === "number"
+            ? leftValue - rightValue
+            : String(leftValue).localeCompare(String(rightValue));
+        return comparison * (sort.direction === "asc" ? 1 : -1);
+      })
+    : items;
 
   const refreshSnapshots = useCallback(async () => {
     const symbols = symbolsKey ? symbolsKey.split(",") : [];
@@ -754,37 +832,72 @@ export function WatchlistPage() {
                     >
                       <Box component="tr">
                         <TableSerialHeader />
-                        {[
-                          "Stock",
-                          "CMP",
-                          "Signal",
-                          "Buy",
-                          "% vs Buy",
-                          "Pattern",
-                          "SWOT",
-                          "Actions",
-                        ].map((h, i) => (
-                          <Box
-                            component="th"
-                            key={h}
-                            sx={{
-                              px: 1.5,
-                              py: 1.25,
-                              textAlign: i === 0 ? "left" : "right",
-                              fontWeight: 700,
-                              fontSize: 12,
-                              letterSpacing: "0.04em",
-                              color: "text.secondary",
-                              whiteSpace: "nowrap",
-                            }}
-                          >
-                            {h}
-                          </Box>
-                        ))}
+                        {(
+                          [
+                            { label: "Stock", key: "stock" },
+                            { label: "CMP", key: "cmp" },
+                            { label: "Signal", key: "signal" },
+                            { label: "Buy", key: "buy" },
+                            { label: "% vs Buy", key: "distance" },
+                            { label: "Pattern", key: "pattern" },
+                            { label: "SWOT", key: "swot" },
+                            { label: "Actions", key: null },
+                          ] as const
+                        ).map(({ label, key }, i) => {
+                          const isActive = sort?.key === key;
+                          return (
+                            <Box
+                              component="th"
+                              key={label}
+                              aria-sort={
+                                isActive
+                                  ? sort.direction === "asc"
+                                    ? "ascending"
+                                    : "descending"
+                                  : "none"
+                              }
+                              sx={{
+                                px: 1.5,
+                                py: 1.25,
+                                textAlign: i === 0 ? "left" : "right",
+                                fontWeight: 700,
+                                fontSize: 12,
+                                letterSpacing: "0.04em",
+                                color: "text.secondary",
+                                whiteSpace: "nowrap",
+                              }}
+                            >
+                              {key ? (
+                                <TableSortLabel
+                                  active={isActive}
+                                  direction={isActive ? sort.direction : "asc"}
+                                  onClick={() =>
+                                    setSort((current) => ({
+                                      key,
+                                      direction:
+                                        current?.key === key &&
+                                        current.direction === "asc"
+                                          ? "desc"
+                                          : "asc",
+                                    }))
+                                  }
+                                  sx={{
+                                    color: "inherit !important",
+                                    font: "inherit",
+                                  }}
+                                >
+                                  {label}
+                                </TableSortLabel>
+                              ) : (
+                                label
+                              )}
+                            </Box>
+                          );
+                        })}
                       </Box>
                     </Box>
                     <Box component="tbody">
-                      {active.items.map((item, rowIndex) => {
+                      {sortedItems.map((item, rowIndex) => {
                         const snap = snapshots[item.symbol];
                         const isExpanded = expanded === item.symbol;
                         return (

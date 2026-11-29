@@ -3,7 +3,7 @@
   "label": "Nifty Energy",
   "group": "indian",
   "source": "niftyindices",
-  "asOf": "2026-05-25",
+  "asOf": "2026-10-18",
   "isProxy": false,
   "stocks": [
     {
@@ -172,11 +172,6 @@
       "marketCap": 0
     },
     {
-      "symbol": "SJVN.NS",
-      "shortName": "SJVN Ltd.",
-      "marketCap": 0
-    },
-    {
       "symbol": "ENRIN.NS",
       "shortName": "Siemens Energy India Ltd.",
       "marketCap": 0
@@ -189,6 +184,11 @@
     {
       "symbol": "SUZLON.NS",
       "shortName": "Suzlon Energy Ltd.",
+      "marketCap": 0
+    },
+    {
+      "symbol": "TDPOWERSYS.NS",
+      "shortName": "TD Power Systems Ltd.",
       "marketCap": 0
     },
     {

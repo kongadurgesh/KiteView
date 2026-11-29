@@ -3,7 +3,7 @@
   "label": "Nifty Midcap 50",
   "group": "indian",
   "source": "niftyindices",
-  "asOf": "2026-05-25",
+  "asOf": "2026-10-18",
   "isProxy": false,
   "stocks": [
     {
@@ -17,11 +17,6 @@
       "marketCap": 0
     },
     {
-      "symbol": "ALKEM.NS",
-      "shortName": "Alkem Laboratories Ltd.",
-      "marketCap": 0
-    },
-    {
       "symbol": "ASHOKLEY.NS",
       "shortName": "Ashok Leyland Ltd.",
       "marketCap": 0
@@ -32,11 +27,6 @@
       "marketCap": 0
     },
     {
-      "symbol": "BSE.NS",
-      "shortName": "BSE Ltd.",
-      "marketCap": 0
-    },
-    {
       "symbol": "BHARATFORG.NS",
       "shortName": "Bharat Forge Ltd.",
       "marketCap": 0
@@ -44,16 +34,6 @@
     {
       "symbol": "BHEL.NS",
       "shortName": "Bharat Heavy Electricals Ltd.",
-      "marketCap": 0
-    },
-    {
-      "symbol": "COFORGE.NS",
-      "shortName": "Coforge Ltd.",
-      "marketCap": 0
-    },
-    {
-      "symbol": "COLPAL.NS",
-      "shortName": "Colgate Palmolive (India) Ltd.",
       "marketCap": 0
     },
     {
@@ -82,8 +62,18 @@
       "marketCap": 0
     },
     {
+      "symbol": "GVT&D.NS",
+      "shortName": "GE Vernova T&D India Ltd.",
+      "marketCap": 0
+    },
+    {
       "symbol": "GMRAIRPORT.NS",
       "shortName": "GMR Airports Ltd.",
+      "marketCap": 0
+    },
+    {
+      "symbol": "GLENMARK.NS",
+      "shortName": "Glenmark Pharmaceuticals Ltd.",
       "marketCap": 0
     },
     {
@@ -117,6 +107,11 @@
       "marketCap": 0
     },
     {
+      "symbol": "INDHOTEL.NS",
+      "shortName": "Indian Hotels Co. Ltd.",
+      "marketCap": 0
+    },
+    {
       "symbol": "INDUSTOWER.NS",
       "shortName": "Indus Towers Ltd.",
       "marketCap": 0
@@ -129,6 +124,11 @@
     {
       "symbol": "NAUKRI.NS",
       "shortName": "Info Edge (India) Ltd.",
+      "marketCap": 0
+    },
+    {
+      "symbol": "JSWENERGY.NS",
+      "shortName": "JSW Energy Ltd.",
       "marketCap": 0
     },
     {
@@ -157,11 +157,6 @@
       "marketCap": 0
     },
     {
-      "symbol": "MPHASIS.NS",
-      "shortName": "MphasiS Ltd.",
-      "marketCap": 0
-    },
-    {
       "symbol": "MCX.NS",
       "shortName": "Multi Commodity Exchange of India Ltd.",
       "marketCap": 0
@@ -174,6 +169,11 @@
     {
       "symbol": "NMDC.NS",
       "shortName": "NMDC Ltd.",
+      "marketCap": 0
+    },
+    {
+      "symbol": "NATIONALUM.NS",
+      "shortName": "National Aluminium Co. Ltd.",
       "marketCap": 0
     },
     {
@@ -202,28 +202,18 @@
       "marketCap": 0
     },
     {
-      "symbol": "POLYCAB.NS",
-      "shortName": "Polycab India Ltd.",
-      "marketCap": 0
-    },
-    {
       "symbol": "PRESTIGE.NS",
       "shortName": "Prestige Estates Projects Ltd.",
       "marketCap": 0
     },
     {
-      "symbol": "SBICARD.NS",
-      "shortName": "SBI Cards and Payment Services Ltd.",
+      "symbol": "RECLTD.NS",
+      "shortName": "REC Ltd.",
       "marketCap": 0
     },
     {
       "symbol": "SRF.NS",
       "shortName": "SRF Ltd.",
-      "marketCap": 0
-    },
-    {
-      "symbol": "SUPREMEIND.NS",
-      "shortName": "Supreme Industries Ltd.",
       "marketCap": 0
     },
     {
@@ -244,6 +234,16 @@
     {
       "symbol": "UPL.NS",
       "shortName": "UPL Ltd.",
+      "marketCap": 0
+    },
+    {
+      "symbol": "UNITDSPR.NS",
+      "shortName": "United Spirits Ltd.",
+      "marketCap": 0
+    },
+    {
+      "symbol": "VMM.NS",
+      "shortName": "Vishal Mega Mart Ltd.",
       "marketCap": 0
     },
     {

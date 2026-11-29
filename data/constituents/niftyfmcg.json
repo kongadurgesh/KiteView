@@ -3,7 +3,7 @@
   "label": "Nifty FMCG",
   "group": "indian",
   "source": "niftyindices",
-  "asOf": "2026-05-25",
+  "asOf": "2026-10-18",
   "isProxy": false,
   "stocks": [
     {
@@ -22,8 +22,8 @@
       "marketCap": 0
     },
     {
-      "symbol": "EMAMILTD.NS",
-      "shortName": "Emami Ltd.",
+      "symbol": "GODFRYPHLP.NS",
+      "shortName": "Godfrey Phillips India Ltd.",
       "marketCap": 0
     },
     {

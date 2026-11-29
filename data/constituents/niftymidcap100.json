@@ -3,7 +3,7 @@
   "label": "Nifty Midcap 100",
   "group": "indian",
   "source": "niftyindices",
-  "asOf": "2026-05-25",
+  "asOf": "2026-10-18",
   "isProxy": false,
   "stocks": [
     {
@@ -32,8 +32,8 @@
       "marketCap": 0
     },
     {
-      "symbol": "ALKEM.NS",
-      "shortName": "Alkem Laboratories Ltd.",
+      "symbol": "APARINDS.NS",
+      "shortName": "Apar Industries Ltd.",
       "marketCap": 0
     },
     {
@@ -52,13 +52,13 @@
       "marketCap": 0
     },
     {
-      "symbol": "BSE.NS",
-      "shortName": "BSE Ltd.",
+      "symbol": "BANKINDIA.NS",
+      "shortName": "Bank of India",
       "marketCap": 0
     },
     {
-      "symbol": "BANKINDIA.NS",
-      "shortName": "Bank of India",
+      "symbol": "MAHABANK.NS",
+      "shortName": "Bank of Maharashtra",
       "marketCap": 0
     },
     {
@@ -109,11 +109,6 @@
     {
       "symbol": "CONCOR.NS",
       "shortName": "Container Corporation of India Ltd.",
-      "marketCap": 0
-    },
-    {
-      "symbol": "COROMANDEL.NS",
-      "shortName": "Coromandel International Ltd.",
       "marketCap": 0
     },
     {
@@ -182,18 +177,13 @@
       "marketCap": 0
     },
     {
+      "symbol": "HINDCOPPER.NS",
+      "shortName": "Hindustan Copper Ltd.",
+      "marketCap": 0
+    },
+    {
       "symbol": "HINDPETRO.NS",
       "shortName": "Hindustan Petroleum Corporation Ltd.",
-      "marketCap": 0
-    },
-    {
-      "symbol": "POWERINDIA.NS",
-      "shortName": "Hitachi Energy India Ltd.",
-      "marketCap": 0
-    },
-    {
-      "symbol": "HUDCO.NS",
-      "shortName": "Housing & Urban Development Corporation Ltd.",
       "marketCap": 0
     },
     {
@@ -214,6 +204,11 @@
     {
       "symbol": "INDIANB.NS",
       "shortName": "Indian Bank",
+      "marketCap": 0
+    },
+    {
+      "symbol": "INDHOTEL.NS",
+      "shortName": "Indian Hotels Co. Ltd.",
       "marketCap": 0
     },
     {
@@ -257,11 +252,6 @@
       "marketCap": 0
     },
     {
-      "symbol": "KPITTECH.NS",
-      "shortName": "KPIT Technologies Ltd.",
-      "marketCap": 0
-    },
-    {
       "symbol": "KALYANKJIL.NS",
       "shortName": "Kalyan Jewellers India Ltd.",
       "marketCap": 0
@@ -289,6 +279,16 @@
     {
       "symbol": "LENSKART.NS",
       "shortName": "Lenskart Solutions Ltd.",
+      "marketCap": 0
+    },
+    {
+      "symbol": "LICI.NS",
+      "shortName": "Life Insurance Corporation of India",
+      "marketCap": 0
+    },
+    {
+      "symbol": "LODHA.NS",
+      "shortName": "Lodha Developers Ltd.",
       "marketCap": 0
     },
     {
@@ -322,6 +322,11 @@
       "marketCap": 0
     },
     {
+      "symbol": "MEESHO.NS",
+      "shortName": "Meesho Ltd.",
+      "marketCap": 0
+    },
+    {
       "symbol": "MOTILALOFS.NS",
       "shortName": "Motilal Oswal Financial Services Ltd.",
       "marketCap": 0
@@ -339,6 +344,11 @@
     {
       "symbol": "NHPC.NS",
       "shortName": "NHPC Ltd.",
+      "marketCap": 0
+    },
+    {
+      "symbol": "NLCINDIA.NS",
+      "shortName": "NLC India Ltd.",
       "marketCap": 0
     },
     {
@@ -402,11 +412,6 @@
       "marketCap": 0
     },
     {
-      "symbol": "POLYCAB.NS",
-      "shortName": "Polycab India Ltd.",
-      "marketCap": 0
-    },
-    {
       "symbol": "PREMIERENE.NS",
       "shortName": "Premier Energies Ltd.",
       "marketCap": 0
@@ -414,6 +419,11 @@
     {
       "symbol": "PRESTIGE.NS",
       "shortName": "Prestige Estates Projects Ltd.",
+      "marketCap": 0
+    },
+    {
+      "symbol": "RECLTD.NS",
+      "shortName": "REC Ltd.",
       "marketCap": 0
     },
     {
@@ -462,16 +472,6 @@
       "marketCap": 0
     },
     {
-      "symbol": "TATAELXSI.NS",
-      "shortName": "Tata Elxsi Ltd.",
-      "marketCap": 0
-    },
-    {
-      "symbol": "TATAINVEST.NS",
-      "shortName": "Tata Investment Corporation Ltd.",
-      "marketCap": 0
-    },
-    {
       "symbol": "TIINDIA.NS",
       "shortName": "Tube Investments of India Ltd.",
       "marketCap": 0
@@ -482,13 +482,13 @@
       "marketCap": 0
     },
     {
-      "symbol": "VMM.NS",
-      "shortName": "Vishal Mega Mart Ltd.",
+      "symbol": "UNITDSPR.NS",
+      "shortName": "United Spirits Ltd.",
       "marketCap": 0
     },
     {
-      "symbol": "IDEA.NS",
-      "shortName": "Vodafone Idea Ltd.",
+      "symbol": "VMM.NS",
+      "shortName": "Vishal Mega Mart Ltd.",
       "marketCap": 0
     },
     {

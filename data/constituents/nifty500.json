@@ -3,17 +3,12 @@
   "label": "Nifty 500",
   "group": "indian",
   "source": "niftyindices",
-  "asOf": "2026-05-25",
+  "asOf": "2026-10-18",
   "isProxy": false,
   "stocks": [
     {
       "symbol": "360ONE.NS",
       "shortName": "360 ONE WAM Ltd.",
-      "marketCap": 0
-    },
-    {
-      "symbol": "3MINDIA.NS",
-      "shortName": "3M India Ltd.",
       "marketCap": 0
     },
     {
@@ -117,16 +112,6 @@
       "marketCap": 0
     },
     {
-      "symbol": "ABFRL.NS",
-      "shortName": "Aditya Birla Fashion and Retail Ltd.",
-      "marketCap": 0
-    },
-    {
-      "symbol": "ABLBL.NS",
-      "shortName": "Aditya Birla Lifestyle Brands Ltd.",
-      "marketCap": 0
-    },
-    {
       "symbol": "ABREL.NS",
       "shortName": "Aditya Birla Real Estate Ltd.",
       "marketCap": 0
@@ -149,6 +134,11 @@
     {
       "symbol": "AEGISVOPAK.NS",
       "shortName": "Aegis Vopak Terminals Ltd.",
+      "marketCap": 0
+    },
+    {
+      "symbol": "AETHER.NS",
+      "shortName": "Aether Industries Ltd.",
       "marketCap": 0
     },
     {
@@ -253,7 +243,7 @@
     },
     {
       "symbol": "ASTERDM.NS",
-      "shortName": "Aster DM Healthcare Ltd.",
+      "shortName": "Aster DM Quality Care Ltd.",
       "marketCap": 0
     },
     {
@@ -282,6 +272,11 @@
       "marketCap": 0
     },
     {
+      "symbol": "AVANTIFEED.NS",
+      "shortName": "Avanti Feeds Ltd.",
+      "marketCap": 0
+    },
+    {
       "symbol": "DMART.NS",
       "shortName": "Avenue Supermarts Ltd.",
       "marketCap": 0
@@ -289,6 +284,11 @@
     {
       "symbol": "AXISBANK.NS",
       "shortName": "Axis Bank Ltd.",
+      "marketCap": 0
+    },
+    {
+      "symbol": "AZAD.NS",
+      "shortName": "Azad Engineering Ltd.",
       "marketCap": 0
     },
     {
@@ -304,6 +304,11 @@
     {
       "symbol": "BSE.NS",
       "shortName": "BSE Ltd.",
+      "marketCap": 0
+    },
+    {
+      "symbol": "BAGMANE.NS",
+      "shortName": "Bagmane Prime Office REIT",
       "marketCap": 0
     },
     {
@@ -367,11 +372,6 @@
       "marketCap": 0
     },
     {
-      "symbol": "BAYERCROP.NS",
-      "shortName": "Bayer Cropscience Ltd.",
-      "marketCap": 0
-    },
-    {
       "symbol": "BELRISE.NS",
       "shortName": "Belrise Industries Ltd.",
       "marketCap": 0
@@ -379,6 +379,11 @@
     {
       "symbol": "BERGEPAINT.NS",
       "shortName": "Berger Paints India Ltd.",
+      "marketCap": 0
+    },
+    {
+      "symbol": "BHARATCOAL.NS",
+      "shortName": "Bharat Coking Coal Ltd.",
       "marketCap": 0
     },
     {
@@ -417,11 +422,6 @@
       "marketCap": 0
     },
     {
-      "symbol": "BIKAJI.NS",
-      "shortName": "Bikaji Foods International Ltd.",
-      "marketCap": 0
-    },
-    {
       "symbol": "GROWW.NS",
       "shortName": "Billionbrains Garage Ventures Ltd.",
       "marketCap": 0
@@ -437,23 +437,13 @@
       "marketCap": 0
     },
     {
-      "symbol": "BLUEDART.NS",
-      "shortName": "Blue Dart Express Ltd.",
-      "marketCap": 0
-    },
-    {
-      "symbol": "BLUEJET.NS",
-      "shortName": "Blue Jet Healthcare Ltd.",
+      "symbol": "BBOX.NS",
+      "shortName": "Black Box Ltd.",
       "marketCap": 0
     },
     {
       "symbol": "BLUESTARCO.NS",
       "shortName": "Blue Star Ltd.",
-      "marketCap": 0
-    },
-    {
-      "symbol": "BBTC.NS",
-      "shortName": "Bombay Burmah Trading Corporation Ltd.",
       "marketCap": 0
     },
     {
@@ -477,8 +467,8 @@
       "marketCap": 0
     },
     {
-      "symbol": "MAPMYINDIA.NS",
-      "shortName": "C.E. Info Systems Ltd.",
+      "symbol": "BIRET.NS",
+      "shortName": "Brookfield India Real Estate Trust",
       "marketCap": 0
     },
     {
@@ -567,8 +557,8 @@
       "marketCap": 0
     },
     {
-      "symbol": "CHALET.NS",
-      "shortName": "Chalet Hotels Ltd.",
+      "symbol": "CMPDI.NS",
+      "shortName": "Central Mine Planning & Design Institute Ltd.",
       "marketCap": 0
     },
     {
@@ -604,6 +594,11 @@
     {
       "symbol": "CUB.NS",
       "shortName": "City Union Bank Ltd.",
+      "marketCap": 0
+    },
+    {
+      "symbol": "CLEANMAX.NS",
+      "shortName": "Clean Max Enviro Energy Solutions Ltd.",
       "marketCap": 0
     },
     {
@@ -677,13 +672,13 @@
       "marketCap": 0
     },
     {
-      "symbol": "CYIENT.NS",
-      "shortName": "Cyient Ltd.",
+      "symbol": "CUPID.NS",
+      "shortName": "Cupid Ltd.",
       "marketCap": 0
     },
     {
-      "symbol": "DCMSHRIRAM.NS",
-      "shortName": "DCM Shriram Ltd.",
+      "symbol": "CYIENT.NS",
+      "shortName": "Cyient Ltd.",
       "marketCap": 0
     },
     {
@@ -752,23 +747,8 @@
       "marketCap": 0
     },
     {
-      "symbol": "DUMMYVEDL1.NS",
-      "shortName": "Dummy Vedanta Ltd. 1",
-      "marketCap": 0
-    },
-    {
-      "symbol": "DUMMYVEDL2.NS",
-      "shortName": "Dummy Vedanta Ltd. 2",
-      "marketCap": 0
-    },
-    {
-      "symbol": "DUMMYVEDL3.NS",
-      "shortName": "Dummy Vedanta Ltd. 3",
-      "marketCap": 0
-    },
-    {
-      "symbol": "DUMMYVEDL4.NS",
-      "shortName": "Dummy Vedanta Ltd. 4",
+      "symbol": "DUMMYHEG.NS",
+      "shortName": "Dummy HEG Ltd.",
       "marketCap": 0
     },
     {
@@ -779,6 +759,11 @@
     {
       "symbol": "EIHOTEL.NS",
       "shortName": "EIH Ltd.",
+      "marketCap": 0
+    },
+    {
+      "symbol": "EMBASSY.NS",
+      "shortName": "EMBASSY OFFICE PARKS REIT",
       "marketCap": 0
     },
     {
@@ -819,11 +804,6 @@
     {
       "symbol": "ENGINERSIN.NS",
       "shortName": "Engineers India Ltd.",
-      "marketCap": 0
-    },
-    {
-      "symbol": "ERIS.NS",
-      "shortName": "Eris Lifesciences Ltd.",
       "marketCap": 0
     },
     {
@@ -879,6 +859,11 @@
     {
       "symbol": "FORTIS.NS",
       "shortName": "Fortis Healthcare Ltd.",
+      "marketCap": 0
+    },
+    {
+      "symbol": "FRACTAL.NS",
+      "shortName": "Fractal Analytics Ltd.",
       "marketCap": 0
     },
     {
@@ -942,11 +927,6 @@
       "marketCap": 0
     },
     {
-      "symbol": "GODIGIT.NS",
-      "shortName": "Go Digit General Insurance Ltd.",
-      "marketCap": 0
-    },
-    {
       "symbol": "GPIL.NS",
       "shortName": "Godawari Power & Ispat Ltd.",
       "marketCap": 0
@@ -1007,11 +987,6 @@
       "marketCap": 0
     },
     {
-      "symbol": "HEG.NS",
-      "shortName": "H.E.G. Ltd.",
-      "marketCap": 0
-    },
-    {
       "symbol": "HBLENGINE.NS",
       "shortName": "HBL Engineering Ltd.",
       "marketCap": 0
@@ -1039,6 +1014,11 @@
     {
       "symbol": "HDFCLIFE.NS",
       "shortName": "HDFC Life Insurance Company Ltd.",
+      "marketCap": 0
+    },
+    {
+      "symbol": "HEGAM.NS",
+      "shortName": "HEG Advanced Materials Ltd.",
       "marketCap": 0
     },
     {
@@ -1167,6 +1147,11 @@
       "marketCap": 0
     },
     {
+      "symbol": "INOXINDIA.NS",
+      "shortName": "INOX India Ltd.",
+      "marketCap": 0
+    },
+    {
       "symbol": "IRB.NS",
       "shortName": "IRB Infrastructure Developers Ltd.",
       "marketCap": 0
@@ -1189,11 +1174,6 @@
     {
       "symbol": "ITI.NS",
       "shortName": "ITI Ltd.",
-      "marketCap": 0
-    },
-    {
-      "symbol": "INDGN.NS",
-      "shortName": "Indegene Ltd.",
       "marketCap": 0
     },
     {
@@ -1302,11 +1282,6 @@
       "marketCap": 0
     },
     {
-      "symbol": "JBCHEPHARM.NS",
-      "shortName": "J.B. Chemicals & Pharmaceuticals Ltd.",
-      "marketCap": 0
-    },
-    {
       "symbol": "JKCEMENT.NS",
       "shortName": "J.K. Cement Ltd.",
       "marketCap": 0
@@ -1329,11 +1304,6 @@
     {
       "symbol": "JSWCEMENT.NS",
       "shortName": "JSW Cement Ltd.",
-      "marketCap": 0
-    },
-    {
-      "symbol": "JSWDULUX.NS",
-      "shortName": "JSW Dulux Ltd.",
       "marketCap": 0
     },
     {
@@ -1397,11 +1367,6 @@
       "marketCap": 0
     },
     {
-      "symbol": "JUBLPHARMA.NS",
-      "shortName": "Jubilant Pharmova Ltd.",
-      "marketCap": 0
-    },
-    {
       "symbol": "JWL.NS",
       "shortName": "Jupiter Wagons Ltd.",
       "marketCap": 0
@@ -1424,6 +1389,11 @@
     {
       "symbol": "KPITTECH.NS",
       "shortName": "KPIT Technologies Ltd.",
+      "marketCap": 0
+    },
+    {
+      "symbol": "KSB.NS",
+      "shortName": "KSB Ltd.",
       "marketCap": 0
     },
     {
@@ -1459,6 +1429,11 @@
     {
       "symbol": "KFINTECH.NS",
       "shortName": "Kfin Technologies Ltd.",
+      "marketCap": 0
+    },
+    {
+      "symbol": "KIRLOSBROS.NS",
+      "shortName": "Kirloskar Brothers Ltd.",
       "marketCap": 0
     },
     {
@@ -1512,18 +1487,8 @@
       "marketCap": 0
     },
     {
-      "symbol": "LATENTVIEW.NS",
-      "shortName": "Latent View Analytics Ltd.",
-      "marketCap": 0
-    },
-    {
       "symbol": "LAURUSLABS.NS",
       "shortName": "Laurus Labs Ltd.",
-      "marketCap": 0
-    },
-    {
-      "symbol": "THELEELA.NS",
-      "shortName": "Leela Palaces Hotels & Resorts Ltd.",
       "marketCap": 0
     },
     {
@@ -1569,6 +1534,11 @@
     {
       "symbol": "MRF.NS",
       "shortName": "MRF Ltd.",
+      "marketCap": 0
+    },
+    {
+      "symbol": "MTARTECH.NS",
+      "shortName": "MTAR Technologies Ltd.",
       "marketCap": 0
     },
     {
@@ -1742,18 +1712,8 @@
       "marketCap": 0
     },
     {
-      "symbol": "NEWGEN.NS",
-      "shortName": "Newgen Software Technologies Ltd.",
-      "marketCap": 0
-    },
-    {
       "symbol": "NAM-INDIA.NS",
       "shortName": "Nippon Life India Asset Management Ltd.",
-      "marketCap": 0
-    },
-    {
-      "symbol": "NIVABUPA.NS",
-      "shortName": "Niva Bupa Health Insurance Company Ltd.",
       "marketCap": 0
     },
     {
@@ -1867,11 +1827,6 @@
       "marketCap": 0
     },
     {
-      "symbol": "PFIZER.NS",
-      "shortName": "Pfizer Ltd.",
-      "marketCap": 0
-    },
-    {
       "symbol": "PHOENIXLTD.NS",
       "shortName": "Phoenix Mills Ltd.",
       "marketCap": 0
@@ -1934,6 +1889,16 @@
     {
       "symbol": "PRESTIGE.NS",
       "shortName": "Prestige Estates Projects Ltd.",
+      "marketCap": 0
+    },
+    {
+      "symbol": "PFOCUS.NS",
+      "shortName": "Prime Focus Ltd.",
+      "marketCap": 0
+    },
+    {
+      "symbol": "PRIVISCL.NS",
+      "shortName": "Privi Speciality Chemicals Ltd.",
       "marketCap": 0
     },
     {
@@ -2007,8 +1972,8 @@
       "marketCap": 0
     },
     {
-      "symbol": "SBFC.NS",
-      "shortName": "SBFC Finance Ltd.",
+      "symbol": "RUBICON.NS",
+      "shortName": "Rubicon Research Ltd.",
       "marketCap": 0
     },
     {
@@ -2024,6 +1989,11 @@
     {
       "symbol": "SJVN.NS",
       "shortName": "SJVN Ltd.",
+      "marketCap": 0
+    },
+    {
+      "symbol": "SHRIPISTON.NS",
+      "shortName": "SPR Auto Technologies Ltd.",
       "marketCap": 0
     },
     {
@@ -2052,18 +2022,13 @@
       "marketCap": 0
     },
     {
-      "symbol": "SAPPHIRE.NS",
-      "shortName": "Sapphire Foods India Ltd.",
+      "symbol": "SANSERA.NS",
+      "shortName": "Sansera Engineering Ltd.",
       "marketCap": 0
     },
     {
       "symbol": "SARDAEN.NS",
       "shortName": "Sarda Energy and Minerals Ltd.",
-      "marketCap": 0
-    },
-    {
-      "symbol": "SAREGAMA.NS",
-      "shortName": "Saregama India Ltd",
       "marketCap": 0
     },
     {
@@ -2127,11 +2092,6 @@
       "marketCap": 0
     },
     {
-      "symbol": "SONATSOFTW.NS",
-      "shortName": "Sonata Software Ltd.",
-      "marketCap": 0
-    },
-    {
       "symbol": "STARHEALTH.NS",
       "shortName": "Star Health and Allied Insurance Company Ltd.",
       "marketCap": 0
@@ -2144,6 +2104,11 @@
     {
       "symbol": "SAIL.NS",
       "shortName": "Steel Authority of India Ltd.",
+      "marketCap": 0
+    },
+    {
+      "symbol": "STLTECH.NS",
+      "shortName": "Sterlite Technologies Ltd.",
       "marketCap": 0
     },
     {
@@ -2169,11 +2134,6 @@
     {
       "symbol": "SUPREMEIND.NS",
       "shortName": "Supreme Industries Ltd.",
-      "marketCap": 0
-    },
-    {
-      "symbol": "SPLPETRO.NS",
-      "shortName": "Supreme Petrochem Ltd.",
       "marketCap": 0
     },
     {
@@ -2204,6 +2164,11 @@
     {
       "symbol": "TBOTEK.NS",
       "shortName": "TBO Tek Ltd.",
+      "marketCap": 0
+    },
+    {
+      "symbol": "TDPOWERSYS.NS",
+      "shortName": "TD Power Systems Ltd.",
       "marketCap": 0
     },
     {
@@ -2302,6 +2267,11 @@
       "marketCap": 0
     },
     {
+      "symbol": "THANGAMAYL.NS",
+      "shortName": "Thangamayil Jewellery Ltd.",
+      "marketCap": 0
+    },
+    {
       "symbol": "NIACL.NS",
       "shortName": "The New India Assurance Company Ltd.",
       "marketCap": 0
@@ -2344,11 +2314,6 @@
     {
       "symbol": "TARIL.NS",
       "shortName": "Transformers And Rectifiers (India) Ltd.",
-      "marketCap": 0
-    },
-    {
-      "symbol": "TRAVELFOOD.NS",
-      "shortName": "Travel Food Services Ltd.",
       "marketCap": 0
     },
     {
@@ -2432,8 +2397,28 @@
       "marketCap": 0
     },
     {
+      "symbol": "VAML.NS",
+      "shortName": "Vedanta Aluminium Metal Ltd.",
+      "marketCap": 0
+    },
+    {
+      "symbol": "VISL.NS",
+      "shortName": "Vedanta Iron and Steel Ltd.",
+      "marketCap": 0
+    },
+    {
       "symbol": "VEDL.NS",
       "shortName": "Vedanta Ltd.",
+      "marketCap": 0
+    },
+    {
+      "symbol": "VOGL.NS",
+      "shortName": "Vedanta Oil and Gas Ltd.",
+      "marketCap": 0
+    },
+    {
+      "symbol": "VEDPOWER.NS",
+      "shortName": "Vedanta Power Ltd.",
       "marketCap": 0
     },
     {
