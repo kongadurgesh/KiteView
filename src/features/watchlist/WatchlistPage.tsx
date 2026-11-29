@@ -25,6 +25,7 @@ import { Alert, TableSerialCell, TableSerialHeader } from "../../components/ui";
 import { SectionHeader } from "../../components/ui";
 import { PAGE_COPY } from "../../content/pageCopy";
 import { fmtDistPct, fmtNumber } from "../../lib/format";
+import { getSuggestedQuantityInvestment } from "../../lib/quantityInvestment";
 import {
   fetchSwotBatch,
   fetchWatchlistSnapshot,
@@ -66,6 +67,8 @@ type WatchlistSortKey =
   | "cmp"
   | "signal"
   | "buy"
+  | "quantity"
+  | "investment"
   | "distance"
   | "pattern"
   | "swot";
@@ -93,9 +96,14 @@ function getWatchlistSortValue(
       return snapshot && Number.isFinite(snapshot.buyPrice)
         ? snapshot.buyPrice
         : null;
+    case "quantity":
+      return getSuggestedQuantityInvestment(snapshot?.buyPrice)?.qty ?? null;
+    case "investment":
+      return getSuggestedQuantityInvestment(snapshot?.buyPrice)?.amount ?? null;
     case "distance":
       return snapshot?.buyPrice && snapshot.currentPrice
-        ? ((snapshot.currentPrice - snapshot.buyPrice) / snapshot.buyPrice) * 100
+        ? ((snapshot.currentPrice - snapshot.buyPrice) / snapshot.buyPrice) *
+            100
         : null;
     case "pattern":
       return snapshot?.patternDate ?? null;
@@ -107,10 +115,12 @@ function getWatchlistSortValue(
         snapshot?.swotThreats,
       ];
       if (counts.every((count) => count == null)) return null;
-      return (snapshot?.swotStrengths ?? 0)
-        + (snapshot?.swotOpportunities ?? 0)
-        - (snapshot?.swotWeaknesses ?? 0)
-        - (snapshot?.swotThreats ?? 0);
+      return (
+        (snapshot?.swotStrengths ?? 0) +
+        (snapshot?.swotOpportunities ?? 0) -
+        (snapshot?.swotWeaknesses ?? 0) -
+        (snapshot?.swotThreats ?? 0)
+      );
     }
   }
 }
@@ -817,7 +827,7 @@ export function WatchlistPage() {
                     component="table"
                     sx={{
                       width: "100%",
-                      minWidth: 760,
+                      minWidth: 920,
                       borderCollapse: "collapse",
                       fontSize: 13,
                     }}
@@ -838,6 +848,8 @@ export function WatchlistPage() {
                             { label: "CMP", key: "cmp" },
                             { label: "Signal", key: "signal" },
                             { label: "Buy", key: "buy" },
+                            { label: "Quantity", key: "quantity" },
+                            { label: "Investment", key: "investment" },
                             { label: "% vs Buy", key: "distance" },
                             { label: "Pattern", key: "pattern" },
                             { label: "SWOT", key: "swot" },
@@ -899,6 +911,8 @@ export function WatchlistPage() {
                     <Box component="tbody">
                       {sortedItems.map((item, rowIndex) => {
                         const snap = snapshots[item.symbol];
+                        const quantityInvestment =
+                          getSuggestedQuantityInvestment(snap?.buyPrice);
                         const isExpanded = expanded === item.symbol;
                         return (
                           <Fragment key={item.symbol}>
@@ -985,6 +999,32 @@ export function WatchlistPage() {
                               >
                                 {snap?.buyPrice
                                   ? fmtNumber(snap.buyPrice)
+                                  : "—"}
+                              </Box>
+                              <Box
+                                component="td"
+                                sx={{
+                                  px: 1.5,
+                                  py: 1.25,
+                                  textAlign: "right",
+                                  fontFamily: "monospace",
+                                  fontWeight: 600,
+                                }}
+                              >
+                                {quantityInvestment?.qty ?? "—"}
+                              </Box>
+                              <Box
+                                component="td"
+                                sx={{
+                                  px: 1.5,
+                                  py: 1.25,
+                                  textAlign: "right",
+                                  fontFamily: "monospace",
+                                  fontWeight: 600,
+                                }}
+                              >
+                                {quantityInvestment
+                                  ? fmtNumber(quantityInvestment.amount)
                                   : "—"}
                               </Box>
                               <Box
