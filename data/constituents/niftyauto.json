@@ -3,7 +3,7 @@
   "label": "Nifty Auto",
   "group": "indian",
   "source": "niftyindices",
-  "asOf": "2026-05-25",
+  "asOf": "2026-10-18",
   "isProxy": false,
   "stocks": [
     {
@@ -32,13 +32,13 @@
       "marketCap": 0
     },
     {
-      "symbol": "EXIDEIND.NS",
-      "shortName": "Exide Industries Ltd.",
+      "symbol": "HEROMOTOCO.NS",
+      "shortName": "Hero MotoCorp Ltd.",
       "marketCap": 0
     },
     {
-      "symbol": "HEROMOTOCO.NS",
-      "shortName": "Hero MotoCorp Ltd.",
+      "symbol": "HYUNDAI.NS",
+      "shortName": "Hyundai Motor India Ltd.",
       "marketCap": 0
     },
     {

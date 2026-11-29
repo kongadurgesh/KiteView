@@ -3,7 +3,7 @@
   "label": "Nifty Smallcap 100",
   "group": "indian",
   "source": "niftyindices",
-  "asOf": "2026-05-25",
+  "asOf": "2026-10-18",
   "isProxy": false,
   "stocks": [
     {
@@ -12,18 +12,13 @@
       "marketCap": 0
     },
     {
-      "symbol": "ABREL.NS",
-      "shortName": "Aditya Birla Real Estate Ltd.",
+      "symbol": "ACUTAAS.NS",
+      "shortName": "Acutaas Chemicals Ltd.",
       "marketCap": 0
     },
     {
       "symbol": "AEGISLOG.NS",
       "shortName": "Aegis Logistics Ltd.",
-      "marketCap": 0
-    },
-    {
-      "symbol": "AFCONS.NS",
-      "shortName": "Afcons Infrastructure Ltd.",
       "marketCap": 0
     },
     {
@@ -57,13 +52,8 @@
       "marketCap": 0
     },
     {
-      "symbol": "APTUS.NS",
-      "shortName": "Aptus Value Housing Finance India Ltd.",
-      "marketCap": 0
-    },
-    {
-      "symbol": "ASTERDM.NS",
-      "shortName": "Aster DM Healthcare Ltd.",
+      "symbol": "APOLLOTYRE.NS",
+      "shortName": "Apollo Tyres Ltd.",
       "marketCap": 0
     },
     {
@@ -72,13 +62,13 @@
       "marketCap": 0
     },
     {
-      "symbol": "BEML.NS",
-      "shortName": "BEML Ltd.",
+      "symbol": "AVANTIFEED.NS",
+      "shortName": "Avanti Feeds Ltd.",
       "marketCap": 0
     },
     {
-      "symbol": "BLS.NS",
-      "shortName": "BLS International Services Ltd.",
+      "symbol": "BEML.NS",
+      "shortName": "BEML Ltd.",
       "marketCap": 0
     },
     {
@@ -87,8 +77,13 @@
       "marketCap": 0
     },
     {
-      "symbol": "FIRSTCRY.NS",
-      "shortName": "Brainbees Solutions Ltd.",
+      "symbol": "BELRISE.NS",
+      "shortName": "Belrise Industries Ltd.",
+      "marketCap": 0
+    },
+    {
+      "symbol": "BHARATCOAL.NS",
+      "shortName": "Bharat Coking Coal Ltd.",
       "marketCap": 0
     },
     {
@@ -107,8 +102,8 @@
       "marketCap": 0
     },
     {
-      "symbol": "CASTROLIND.NS",
-      "shortName": "Castrol India Ltd.",
+      "symbol": "CEMPRO.NS",
+      "shortName": "Cemindia Projects Ltd.",
       "marketCap": 0
     },
     {
@@ -117,8 +112,13 @@
       "marketCap": 0
     },
     {
-      "symbol": "CHAMBLFERT.NS",
-      "shortName": "Chambal Fertilizers & Chemicals Ltd.",
+      "symbol": "CMPDI.NS",
+      "shortName": "Central Mine Planning & Design Institute Ltd.",
+      "marketCap": 0
+    },
+    {
+      "symbol": "CHENNPETRO.NS",
+      "shortName": "Chennai Petroleum Corporation Ltd.",
       "marketCap": 0
     },
     {
@@ -152,6 +152,11 @@
       "marketCap": 0
     },
     {
+      "symbol": "CUPID.NS",
+      "shortName": "Cupid Ltd.",
+      "marketCap": 0
+    },
+    {
       "symbol": "DATAPATTNS.NS",
       "shortName": "Data Patterns (India) Ltd.",
       "marketCap": 0
@@ -177,18 +182,23 @@
       "marketCap": 0
     },
     {
+      "symbol": "EMMVEE.NS",
+      "shortName": "Emmvee Photovoltaic Power Ltd.",
+      "marketCap": 0
+    },
+    {
       "symbol": "FSL.NS",
       "shortName": "Firstsource Solutions Ltd.",
       "marketCap": 0
     },
     {
-      "symbol": "FIVESTAR.NS",
-      "shortName": "Five-Star Business Finance Ltd.",
+      "symbol": "FORCEMOT.NS",
+      "shortName": "Force Motors Ltd.",
       "marketCap": 0
     },
     {
-      "symbol": "FORCEMOT.NS",
-      "shortName": "Force Motors Ltd.",
+      "symbol": "GALLANTT.NS",
+      "shortName": "Gallantt Ispat Ltd.",
       "marketCap": 0
     },
     {
@@ -222,13 +232,13 @@
       "marketCap": 0
     },
     {
-      "symbol": "HSCL.NS",
-      "shortName": "Himadri Speciality Chemical Ltd.",
+      "symbol": "HFCL.NS",
+      "shortName": "HFCL Ltd.",
       "marketCap": 0
     },
     {
-      "symbol": "HINDCOPPER.NS",
-      "shortName": "Hindustan Copper Ltd.",
+      "symbol": "HSCL.NS",
+      "shortName": "Himadri Speciality Chemical Ltd.",
       "marketCap": 0
     },
     {
@@ -244,11 +254,6 @@
     {
       "symbol": "IIFL.NS",
       "shortName": "IIFL Finance Ltd.",
-      "marketCap": 0
-    },
-    {
-      "symbol": "IRCON.NS",
-      "shortName": "IRCON International Ltd.",
       "marketCap": 0
     },
     {
@@ -277,11 +282,6 @@
       "marketCap": 0
     },
     {
-      "symbol": "JMFINANCIL.NS",
-      "shortName": "JM Financial Ltd.",
-      "marketCap": 0
-    },
-    {
       "symbol": "JSWCEMENT.NS",
       "shortName": "JSW Cement Ltd.",
       "marketCap": 0
@@ -289,6 +289,11 @@
     {
       "symbol": "JYOTICNC.NS",
       "shortName": "Jyoti CNC Automation Ltd.",
+      "marketCap": 0
+    },
+    {
+      "symbol": "KPITTECH.NS",
+      "shortName": "KPIT Technologies Ltd.",
       "marketCap": 0
     },
     {
@@ -312,6 +317,16 @@
       "marketCap": 0
     },
     {
+      "symbol": "KIRLOSENG.NS",
+      "shortName": "Kirloskar Oil Eng Ltd.",
+      "marketCap": 0
+    },
+    {
+      "symbol": "MTARTECH.NS",
+      "shortName": "MTAR Technologies Ltd.",
+      "marketCap": 0
+    },
+    {
       "symbol": "MANAPPURAM.NS",
       "shortName": "Manappuram Finance Ltd.",
       "marketCap": 0
@@ -322,11 +337,6 @@
       "marketCap": 0
     },
     {
-      "symbol": "MEESHO.NS",
-      "shortName": "Meesho Ltd.",
-      "marketCap": 0
-    },
-    {
       "symbol": "NATCOPHARM.NS",
       "shortName": "NATCO Pharma Ltd.",
       "marketCap": 0
@@ -334,11 +344,6 @@
     {
       "symbol": "NBCC.NS",
       "shortName": "NBCC (India) Ltd.",
-      "marketCap": 0
-    },
-    {
-      "symbol": "NH.NS",
-      "shortName": "Narayana Hrudayalaya Ltd.",
       "marketCap": 0
     },
     {
@@ -367,6 +372,11 @@
       "marketCap": 0
     },
     {
+      "symbol": "ONESOURCE.NS",
+      "shortName": "Onesource Specialty Pharma Ltd.",
+      "marketCap": 0
+    },
+    {
       "symbol": "PGEL.NS",
       "shortName": "PG Electroplast Ltd.",
       "marketCap": 0
@@ -387,11 +397,6 @@
       "marketCap": 0
     },
     {
-      "symbol": "PIRAMALFIN.NS",
-      "shortName": "Piramal Finance Ltd.",
-      "marketCap": 0
-    },
-    {
       "symbol": "PPLPHARMA.NS",
       "shortName": "Piramal Pharma Ltd.",
       "marketCap": 0
@@ -399,6 +404,11 @@
     {
       "symbol": "POONAWALLA.NS",
       "shortName": "Poonawalla Fincorp Ltd.",
+      "marketCap": 0
+    },
+    {
+      "symbol": "RRKABEL.NS",
+      "shortName": "R R Kabel Ltd.",
       "marketCap": 0
     },
     {
@@ -412,11 +422,6 @@
       "marketCap": 0
     },
     {
-      "symbol": "RPOWER.NS",
-      "shortName": "Reliance Power Ltd.",
-      "marketCap": 0
-    },
-    {
       "symbol": "SAGILITY.NS",
       "shortName": "Sagility Ltd.",
       "marketCap": 0
@@ -427,13 +432,8 @@
       "marketCap": 0
     },
     {
-      "symbol": "SARDAEN.NS",
-      "shortName": "Sarda Energy and Minerals Ltd.",
-      "marketCap": 0
-    },
-    {
-      "symbol": "SIGNATURE.NS",
-      "shortName": "Signatureglobal (India) Ltd.",
+      "symbol": "SAMMAANCAP.NS",
+      "shortName": "Sammaan Capital Ltd.",
       "marketCap": 0
     },
     {
@@ -442,13 +442,8 @@
       "marketCap": 0
     },
     {
-      "symbol": "STARHEALTH.NS",
-      "shortName": "Star Health and Allied Insurance Company Ltd.",
-      "marketCap": 0
-    },
-    {
-      "symbol": "SWANCORP.NS",
-      "shortName": "Swan Corp Ltd.",
+      "symbol": "STLTECH.NS",
+      "shortName": "Sterlite Technologies Ltd.",
       "marketCap": 0
     },
     {
@@ -457,8 +452,23 @@
       "marketCap": 0
     },
     {
+      "symbol": "SYRMA.NS",
+      "shortName": "Syrma SGS Technology Ltd.",
+      "marketCap": 0
+    },
+    {
+      "symbol": "TDPOWERSYS.NS",
+      "shortName": "TD Power Systems Ltd.",
+      "marketCap": 0
+    },
+    {
       "symbol": "TATACHEM.NS",
       "shortName": "Tata Chemicals Ltd.",
+      "marketCap": 0
+    },
+    {
+      "symbol": "TATAELXSI.NS",
+      "shortName": "Tata Elxsi Ltd.",
       "marketCap": 0
     },
     {
@@ -472,11 +482,6 @@
       "marketCap": 0
     },
     {
-      "symbol": "RAMCOCEM.NS",
-      "shortName": "The Ramco Cements Ltd.",
-      "marketCap": 0
-    },
-    {
       "symbol": "TRITURBINE.NS",
       "shortName": "Triveni Turbine Ltd.",
       "marketCap": 0
@@ -487,23 +492,18 @@
       "marketCap": 0
     },
     {
+      "symbol": "VEDPOWER.NS",
+      "shortName": "Vedanta Power Ltd.",
+      "marketCap": 0
+    },
+    {
       "symbol": "WELCORP.NS",
       "shortName": "Welspun Corp Ltd.",
       "marketCap": 0
     },
     {
-      "symbol": "WHIRLPOOL.NS",
-      "shortName": "Whirlpool of India Ltd.",
-      "marketCap": 0
-    },
-    {
       "symbol": "WOCKPHARMA.NS",
       "shortName": "Wockhardt Ltd.",
-      "marketCap": 0
-    },
-    {
-      "symbol": "ZENSARTECH.NS",
-      "shortName": "Zensar Technolgies Ltd.",
       "marketCap": 0
     }
   ]

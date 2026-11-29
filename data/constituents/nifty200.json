@@ -3,7 +3,7 @@
   "label": "Nifty 200",
   "group": "indian",
   "source": "niftyindices",
-  "asOf": "2026-05-25",
+  "asOf": "2026-10-18",
   "isProxy": false,
   "stocks": [
     {
@@ -62,13 +62,13 @@
       "marketCap": 0
     },
     {
-      "symbol": "ALKEM.NS",
-      "shortName": "Alkem Laboratories Ltd.",
+      "symbol": "AMBUJACEM.NS",
+      "shortName": "Ambuja Cements Ltd.",
       "marketCap": 0
     },
     {
-      "symbol": "AMBUJACEM.NS",
-      "shortName": "Ambuja Cements Ltd.",
+      "symbol": "APARINDS.NS",
+      "shortName": "Apar Industries Ltd.",
       "marketCap": 0
     },
     {
@@ -139,6 +139,11 @@
     {
       "symbol": "BANKINDIA.NS",
       "shortName": "Bank of India",
+      "marketCap": 0
+    },
+    {
+      "symbol": "MAHABANK.NS",
+      "shortName": "Bank of Maharashtra",
       "marketCap": 0
     },
     {
@@ -242,11 +247,6 @@
       "marketCap": 0
     },
     {
-      "symbol": "COROMANDEL.NS",
-      "shortName": "Coromandel International Ltd.",
-      "marketCap": 0
-    },
-    {
       "symbol": "CUMMINSIND.NS",
       "shortName": "Cummins India Ltd.",
       "marketCap": 0
@@ -274,26 +274,6 @@
     {
       "symbol": "DRREDDY.NS",
       "shortName": "Dr. Reddy's Laboratories Ltd.",
-      "marketCap": 0
-    },
-    {
-      "symbol": "DUMMYVEDL1.NS",
-      "shortName": "Dummy Vedanta Ltd. 1",
-      "marketCap": 0
-    },
-    {
-      "symbol": "DUMMYVEDL2.NS",
-      "shortName": "Dummy Vedanta Ltd. 2",
-      "marketCap": 0
-    },
-    {
-      "symbol": "DUMMYVEDL3.NS",
-      "shortName": "Dummy Vedanta Ltd. 3",
-      "marketCap": 0
-    },
-    {
-      "symbol": "DUMMYVEDL4.NS",
-      "shortName": "Dummy Vedanta Ltd. 4",
       "marketCap": 0
     },
     {
@@ -407,6 +387,11 @@
       "marketCap": 0
     },
     {
+      "symbol": "HINDCOPPER.NS",
+      "shortName": "Hindustan Copper Ltd.",
+      "marketCap": 0
+    },
+    {
       "symbol": "HINDPETRO.NS",
       "shortName": "Hindustan Petroleum Corporation Ltd.",
       "marketCap": 0
@@ -424,11 +409,6 @@
     {
       "symbol": "POWERINDIA.NS",
       "shortName": "Hitachi Energy India Ltd.",
-      "marketCap": 0
-    },
-    {
-      "symbol": "HUDCO.NS",
-      "shortName": "Housing & Urban Development Corporation Ltd.",
       "marketCap": 0
     },
     {
@@ -547,11 +527,6 @@
       "marketCap": 0
     },
     {
-      "symbol": "KPITTECH.NS",
-      "shortName": "KPIT Technologies Ltd.",
-      "marketCap": 0
-    },
-    {
       "symbol": "KALYANKJIL.NS",
       "shortName": "Kalyan Jewellers India Ltd.",
       "marketCap": 0
@@ -594,6 +569,11 @@
     {
       "symbol": "LENSKART.NS",
       "shortName": "Lenskart Solutions Ltd.",
+      "marketCap": 0
+    },
+    {
+      "symbol": "LICI.NS",
+      "shortName": "Life Insurance Corporation of India",
       "marketCap": 0
     },
     {
@@ -652,6 +632,11 @@
       "marketCap": 0
     },
     {
+      "symbol": "MEESHO.NS",
+      "shortName": "Meesho Ltd.",
+      "marketCap": 0
+    },
+    {
       "symbol": "MOTILALOFS.NS",
       "shortName": "Motilal Oswal Financial Services Ltd.",
       "marketCap": 0
@@ -674,6 +659,11 @@
     {
       "symbol": "NHPC.NS",
       "shortName": "NHPC Ltd.",
+      "marketCap": 0
+    },
+    {
+      "symbol": "NLCINDIA.NS",
+      "shortName": "NLC India Ltd.",
       "marketCap": 0
     },
     {
@@ -827,11 +817,6 @@
       "marketCap": 0
     },
     {
-      "symbol": "SHREECEM.NS",
-      "shortName": "Shree Cement Ltd.",
-      "marketCap": 0
-    },
-    {
       "symbol": "SHRIRAMFIN.NS",
       "shortName": "Shriram Finance Ltd.",
       "marketCap": 0
@@ -907,16 +892,6 @@
       "marketCap": 0
     },
     {
-      "symbol": "TATAELXSI.NS",
-      "shortName": "Tata Elxsi Ltd.",
-      "marketCap": 0
-    },
-    {
-      "symbol": "TATAINVEST.NS",
-      "shortName": "Tata Investment Corporation Ltd.",
-      "marketCap": 0
-    },
-    {
       "symbol": "TMCV.NS",
       "shortName": "Tata Motors Ltd.",
       "marketCap": 0
@@ -984,6 +959,11 @@
     {
       "symbol": "VBL.NS",
       "shortName": "Varun Beverages Ltd.",
+      "marketCap": 0
+    },
+    {
+      "symbol": "VAML.NS",
+      "shortName": "Vedanta Aluminium Metal Ltd.",
       "marketCap": 0
     },
     {

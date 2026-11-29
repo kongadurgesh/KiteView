@@ -3,7 +3,7 @@
   "label": "Nifty Next 50",
   "group": "indian",
   "source": "niftyindices",
-  "asOf": "2026-05-25",
+  "asOf": "2026-10-18",
   "isProxy": false,
   "stocks": [
     {
@@ -92,26 +92,6 @@
       "marketCap": 0
     },
     {
-      "symbol": "DUMMYVEDL1.NS",
-      "shortName": "Dummy Vedanta Ltd. 1",
-      "marketCap": 0
-    },
-    {
-      "symbol": "DUMMYVEDL2.NS",
-      "shortName": "Dummy Vedanta Ltd. 2",
-      "marketCap": 0
-    },
-    {
-      "symbol": "DUMMYVEDL3.NS",
-      "shortName": "Dummy Vedanta Ltd. 3",
-      "marketCap": 0
-    },
-    {
-      "symbol": "DUMMYVEDL4.NS",
-      "shortName": "Dummy Vedanta Ltd. 4",
-      "marketCap": 0
-    },
-    {
       "symbol": "GAIL.NS",
       "shortName": "GAIL (India) Ltd.",
       "marketCap": 0
@@ -137,13 +117,13 @@
       "marketCap": 0
     },
     {
-      "symbol": "HYUNDAI.NS",
-      "shortName": "Hyundai Motor India Ltd.",
+      "symbol": "POWERINDIA.NS",
+      "shortName": "Hitachi Energy India Ltd.",
       "marketCap": 0
     },
     {
-      "symbol": "INDHOTEL.NS",
-      "shortName": "Indian Hotels Co. Ltd.",
+      "symbol": "HYUNDAI.NS",
+      "shortName": "Hyundai Motor India Ltd.",
       "marketCap": 0
     },
     {
@@ -167,11 +147,6 @@
       "marketCap": 0
     },
     {
-      "symbol": "LODHA.NS",
-      "shortName": "Lodha Developers Ltd.",
-      "marketCap": 0
-    },
-    {
       "symbol": "MAZDOCK.NS",
       "shortName": "Mazagoan Dock Shipbuilders Ltd.",
       "marketCap": 0
@@ -187,6 +162,11 @@
       "marketCap": 0
     },
     {
+      "symbol": "POLYCAB.NS",
+      "shortName": "Polycab India Ltd.",
+      "marketCap": 0
+    },
+    {
       "symbol": "PFC.NS",
       "shortName": "Power Finance Corporation Ltd.",
       "marketCap": 0
@@ -197,18 +177,8 @@
       "marketCap": 0
     },
     {
-      "symbol": "RECLTD.NS",
-      "shortName": "REC Ltd.",
-      "marketCap": 0
-    },
-    {
       "symbol": "MOTHERSON.NS",
       "shortName": "Samvardhana Motherson International Ltd.",
-      "marketCap": 0
-    },
-    {
-      "symbol": "SHREECEM.NS",
-      "shortName": "Shree Cement Ltd.",
       "marketCap": 0
     },
     {
@@ -257,18 +227,28 @@
       "marketCap": 0
     },
     {
-      "symbol": "UNITDSPR.NS",
-      "shortName": "United Spirits Ltd.",
-      "marketCap": 0
-    },
-    {
       "symbol": "VBL.NS",
       "shortName": "Varun Beverages Ltd.",
       "marketCap": 0
     },
     {
+      "symbol": "VAML.NS",
+      "shortName": "Vedanta Aluminium Metal Ltd.",
+      "marketCap": 0
+    },
+    {
       "symbol": "VEDL.NS",
       "shortName": "Vedanta Ltd.",
+      "marketCap": 0
+    },
+    {
+      "symbol": "IDEA.NS",
+      "shortName": "Vodafone Idea Ltd.",
+      "marketCap": 0
+    },
+    {
+      "symbol": "WIPRO.NS",
+      "shortName": "Wipro Ltd.",
       "marketCap": 0
     },
     {

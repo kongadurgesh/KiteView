@@ -3,7 +3,7 @@
   "label": "Nifty Metal",
   "group": "indian",
   "source": "niftyindices",
-  "asOf": "2026-05-25",
+  "asOf": "2026-10-18",
   "isProxy": false,
   "stocks": [
     {
@@ -14,26 +14,6 @@
     {
       "symbol": "ADANIENT.NS",
       "shortName": "Adani Enterprises Ltd.",
-      "marketCap": 0
-    },
-    {
-      "symbol": "DUMMYVEDL1.NS",
-      "shortName": "Dummy Vedanta Ltd. 1",
-      "marketCap": 0
-    },
-    {
-      "symbol": "DUMMYVEDL2.NS",
-      "shortName": "Dummy Vedanta Ltd. 2",
-      "marketCap": 0
-    },
-    {
-      "symbol": "DUMMYVEDL3.NS",
-      "shortName": "Dummy Vedanta Ltd. 3",
-      "marketCap": 0
-    },
-    {
-      "symbol": "DUMMYVEDL4.NS",
-      "shortName": "Dummy Vedanta Ltd. 4",
       "marketCap": 0
     },
     {
@@ -92,13 +72,13 @@
       "marketCap": 0
     },
     {
-      "symbol": "VEDL.NS",
-      "shortName": "Vedanta Ltd.",
+      "symbol": "VAML.NS",
+      "shortName": "Vedanta Aluminium Metal Ltd.",
       "marketCap": 0
     },
     {
-      "symbol": "WELCORP.NS",
-      "shortName": "Welspun Corp Ltd.",
+      "symbol": "VEDL.NS",
+      "shortName": "Vedanta Ltd.",
       "marketCap": 0
     }
   ]

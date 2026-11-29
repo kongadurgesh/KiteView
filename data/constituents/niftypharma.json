@@ -3,7 +3,7 @@
   "label": "Nifty Pharma",
   "group": "indian",
   "source": "niftyindices",
-  "asOf": "2026-05-25",
+  "asOf": "2026-10-18",
   "isProxy": false,
   "stocks": [
     {
@@ -62,11 +62,6 @@
       "marketCap": 0
     },
     {
-      "symbol": "JBCHEPHARM.NS",
-      "shortName": "J.B. Chemicals & Pharmaceuticals Ltd.",
-      "marketCap": 0
-    },
-    {
       "symbol": "LAURUSLABS.NS",
       "shortName": "Laurus Labs Ltd.",
       "marketCap": 0
@@ -84,6 +79,11 @@
     {
       "symbol": "PPLPHARMA.NS",
       "shortName": "Piramal Pharma Ltd.",
+      "marketCap": 0
+    },
+    {
+      "symbol": "SAILIFE.NS",
+      "shortName": "Sai Life Sciences Ltd.",
       "marketCap": 0
     },
     {

@@ -1,4 +1,4 @@
-import { mkdirSync, writeFileSync } from 'fs';
+import { mkdirSync, readFileSync, writeFileSync } from 'fs';
 import { join, dirname } from 'path';
 import { fileURLToPath } from 'url';
 import { BUNDLED_REFRESH_SPECS } from '../backend/constituentRefreshConfig.js';
@@ -7,8 +7,23 @@ import { dedupeStocks, fetchFromRefreshSpec } from '../backend/constituentFetche
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT_DIR = join(ROOT, 'data', 'constituents');
 const TODAY = new Date().toISOString().slice(0, 10);
+const nseOnly = process.argv.includes('--nse-only');
+const refreshEntries = Object.entries(BUNDLED_REFRESH_SPECS).filter(
+  ([, spec]) => !nseOnly || (spec.kind === 'niftyindices' && spec.group === 'indian'),
+);
+const refreshedIds = new Set(refreshEntries.map(([indexId]) => indexId));
 
 mkdirSync(OUT_DIR, { recursive: true });
+
+function loadUnchangedManifestEntries() {
+  if (!nseOnly) return [];
+  try {
+    const manifest = JSON.parse(readFileSync(join(OUT_DIR, 'manifest.json'), 'utf8'));
+    return (manifest.indices ?? []).filter((entry) => !refreshedIds.has(entry.indexId));
+  } catch {
+    return [];
+  }
+}
 
 function writeBundle(indexId, spec, stocks, source) {
   const payload = {
@@ -32,10 +47,10 @@ async function refreshOne(indexId, spec) {
 }
 
 async function main() {
-  const manifest = { asOf: TODAY, indices: [] };
+  const manifest = { asOf: TODAY, indices: loadUnchangedManifestEntries() };
   const failures = [];
 
-  for (const [indexId, spec] of Object.entries(BUNDLED_REFRESH_SPECS)) {
+  for (const [indexId, spec] of refreshEntries) {
     try {
       const entry = await refreshOne(indexId, spec);
       manifest.indices.push(entry);
